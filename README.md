@@ -42,7 +42,7 @@
 | ${{\color{#925283} You \space must \space let \space me \space know \space if \space you're \space a \space minor \space so \space I'm \space aware, \space that \space is \space my \space only \space boundary \space before \space you \space decide \space to \space be \space friends \space with \space me.}}$ |
 |------------------------------|
 | ㅤ   ㅤ   ㅤ   ㅤ   ㅤ   ㅤ   ㅤ  ㅤ   ㅤ   ㅤ   ㅤ   ㅤ   ㅤ   ㅤ  ${{\color{#925283} I \space also \space prefer \space close \space friends \space over \space 18, \space thank \space you.}}$ |
-| ${{\color{#f9f0b1}   ㅤ   ㅤ   ㅤ   ㅤ   ㅤ I'm \space a \space touch \space comfort! \space feel \space free \space to \space cuddle. \space please \space try \space avoiding \space making \space huge \space cuddle \space piles \space though.}}$ |
+| ${{\color{#f9f0b1}   ㅤ   ㅤ   ㅤ   ㅤ   ㅤ I'm \space a \space touch \space comfort. \space Feel \space free \space to \space cuddle. \space However, \space try \space avoiding \space making \space huge \space cuddle \space piles.}}$ |
 </details>
 
 <img src="https://cdn.imgchest.com/files/8078b62ad76b.png" width="820px">
