@@ -31,7 +31,7 @@ ${{\color{#572b72} ⋆}}$ [*prns*](https://pronouns.cc/@addispam) ${{\color{#572
 <img src="https://cdn.imgchest.com/files/765f569fe846.gif" width="30px"> <img src="https://cdn.imgchest.com/files/115c72ae9450.gif" width="30px"> <img src="https://cdn.imgchest.com/files/a0a43d28d6c5.png" width="600px"> <img src="https://cdn.imgchest.com/files/568654da0acd.png" width="25px"> <img src="https://deltarune.wiki/images/Tenna_overworld_spray.png?cb=80ppe8&h=thumb.php&f=Tenna_overworld_spray.png" width="60px">
 
 <details closed>
-  <summary> ${{\color{#572b72} ‹𝟹}}$ ${{\color{#f9f0b1} mentions!!}}$</summary>
+  <summary> ${{\color{#572b72} ‹𝟹}}$ ${{\color{#f9f0b1} Mentions.}}$</summary>
   
 | ${{\color{#925283} spamton}}$ [𖹭](https://github.com/directfies) ㅤ ${{\color{#925283} cathy}}$ [𖹭](https://github.com/HardRockWitch) ㅤ ${{\color{#925283} mika}}$ [𖹭](https://github.com/weakflowers) ㅤ ${{\color{#925283} sharpness}}$ [𖹭](https://github.com/CONEXlONN) ㅤ ${{\color{#925283} wumble}}$ [𖹭](https://github.com/tirgery123) ㅤ ${{\color{#925283} dice}}$ [𖹭](https://github.com/SpaceKn1ghts) ㅤ ${{\color{#925283} sammi/sib}}$ [𖹭](https://github.com/Iomedy) |
 |------------------------------|
@@ -39,7 +39,7 @@ ${{\color{#572b72} ⋆}}$ [*prns*](https://pronouns.cc/@addispam) ${{\color{#572
 </details> 
 
 <details open>
-  <summary> ${{\color{#572b72} ‹𝟹}}$ ${{\color{#f9f0b1} important!}}$</summary>
+  <summary> ${{\color{#572b72} ‹𝟹}}$ ${{\color{#f9f0b1} Really important info you should be reading.}}$</summary>
 
 | ${{\color{#925283} You \space must \space let \space me \space know \space if \space you're \space a \space minor \space so \space I'm \space aware, \space that \space is \space my \space only \space boundary \space before \space you \space decide \space to \space be \space friends \space with \space me.}}$ |
 |------------------------------|
