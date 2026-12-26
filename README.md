@@ -39,7 +39,7 @@ ${{\color{#572b72} ⋆}}$ [*prns*](https://pronouns.cc/@addispam) ${{\color{#572
 </details> 
 
 <details open>
-  <summary> ${{\color{#572b72} ‹𝟹}}$ ${{\color{#f9f0b1} Really important info you should be reading.}}$</summary>
+  <summary> ${{\color{#572b72} ‹𝟹}}$ ${{\color{#f9f0b1} Really \space important \space info \space you \space should \space be \space reading.}}$</summary>
 
 | ${{\color{#925283} You \space must \space let \space me \space know \space if \space you're \space a \space minor \space so \space I'm \space aware, \space that \space is \space my \space only \space boundary \space before \space you \space decide \space to \space be \space friends \space with \space me.}}$ |
 |------------------------------|
